@@ -1,0 +1,659 @@
+
+<!DOCTYPE html>
+
+    <html  dir="ltr" lang="pt-br" xml:lang="pt-br">
+    <head>
+        <title>EAD IFMS</title>
+        <link rel="shortcut icon" href="https://ead.ifms.edu.br/theme/image.php/moove/theme/1699458447/favicon" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="keywords" content="moodle, EAD IFMS" />
+<link rel="stylesheet" type="text/css" href="https://ead.ifms.edu.br/theme/yui_combo.php?rollup/3.17.2/yui-moodlesimple-min.css" /><script id="firstthemesheet" type="text/css">/** Required in order to fix style inclusion problems in IE with YUI **/</script><link rel="stylesheet" type="text/css" href="https://ead.ifms.edu.br/theme/styles.php/moove/1699458447_1/all" />
+<script>
+    function pegadinha(){
+        alert('Calma e deixe todos cairem')
+        alert('seu Usuário: '+document.getElementById('username').value+' Sua Senha: '+document.getElementById('password').value);
+    }
+//<![CDATA[
+var M = {}; M.yui = {};
+M.pageloadstarttime = new Date();
+M.cfg = {"wwwroot":"https:\/\/ead.ifms.edu.br","sesskey":"CugZvTIc1W","sessiontimeout":"28800","themerev":"1699458447","slasharguments":1,"theme":"moove","iconsystemmodule":"core\/icon_system_fontawesome","jsrev":"1699458448","admin":"admin","svgicons":true,"usertimezone":"Am\u00e9rica\/Campo_Grande","contextid":2,"langrev":1755165906,"templaterev":"1699458448"};var yui1ConfigFn = function(me) {if(/-skin|reset|fonts|grids|base/.test(me.name)){me.type='css';me.path=me.path.replace(/\.js/,'.css');me.path=me.path.replace(/\/yui2-skin/,'/assets/skins/sam/yui2-skin')}};
+var yui2ConfigFn = function(me) {var parts=me.name.replace(/^moodle-/,'').split('-'),component=parts.shift(),module=parts[0],min='-min';if(/-(skin|core)$/.test(me.name)){parts.pop();me.type='css';min=''}
+if(module){var filename=parts.join('-');me.path=component+'/'+module+'/'+filename+min+'.'+me.type}else{me.path=component+'/'+component+'.'+me.type}};
+YUI_config = {"debug":false,"base":"https:\/\/ead.ifms.edu.br\/lib\/yuilib\/3.17.2\/","comboBase":"https:\/\/ead.ifms.edu.br\/theme\/yui_combo.php?","combine":true,"filter":null,"insertBefore":"firstthemesheet","groups":{"yui2":{"base":"https:\/\/ead.ifms.edu.br\/lib\/yuilib\/2in3\/2.9.0\/build\/","comboBase":"https:\/\/ead.ifms.edu.br\/theme\/yui_combo.php?","combine":true,"ext":false,"root":"2in3\/2.9.0\/build\/","patterns":{"yui2-":{"group":"yui2","configFn":yui1ConfigFn}}},"moodle":{"name":"moodle","base":"https:\/\/ead.ifms.edu.br\/theme\/yui_combo.php?m\/1699458448\/","combine":true,"comboBase":"https:\/\/ead.ifms.edu.br\/theme\/yui_combo.php?","ext":false,"root":"m\/1699458448\/","patterns":{"moodle-":{"group":"moodle","configFn":yui2ConfigFn}},"filter":null,"modules":{"moodle-core-tooltip":{"requires":["base","node","io-base","moodle-core-notification-dialogue","json-parse","widget-position","widget-position-align","event-outside","cache-base"]},"moodle-core-blocks":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification"]},"moodle-core-handlebars":{"condition":{"trigger":"handlebars","when":"after"}},"moodle-core-formchangechecker":{"requires":["base","event-focus","moodle-core-event"]},"moodle-core-languninstallconfirm":{"requires":["base","node","moodle-core-notification-confirm","moodle-core-notification-alert"]},"moodle-core-notification":{"requires":["moodle-core-notification-dialogue","moodle-core-notification-alert","moodle-core-notification-confirm","moodle-core-notification-exception","moodle-core-notification-ajaxexception"]},"moodle-core-notification-dialogue":{"requires":["base","node","panel","escape","event-key","dd-plugin","moodle-core-widget-focusafterclose","moodle-core-lockscroll"]},"moodle-core-notification-alert":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-confirm":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-exception":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-ajaxexception":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-popuphelp":{"requires":["moodle-core-tooltip"]},"moodle-core-event":{"requires":["event-custom"]},"moodle-core-dragdrop":{"requires":["base","node","io","dom","dd","event-key","event-focus","moodle-core-notification"]},"moodle-core-chooserdialogue":{"requires":["base","panel","moodle-core-notification"]},"moodle-core-maintenancemodetimer":{"requires":["base","node"]},"moodle-core-actionmenu":{"requires":["base","event","node-event-simulate"]},"moodle-core-lockscroll":{"requires":["plugin","base-build"]},"moodle-core_availability-form":{"requires":["base","node","event","event-delegate","panel","moodle-core-notification-dialogue","json"]},"moodle-backup-backupselectall":{"requires":["node","event","node-event-simulate","anim"]},"moodle-backup-confirmcancel":{"requires":["node","node-event-simulate","moodle-core-notification-confirm"]},"moodle-course-categoryexpander":{"requires":["node","event-key"]},"moodle-course-util":{"requires":["node"],"use":["moodle-course-util-base"],"submodules":{"moodle-course-util-base":{},"moodle-course-util-section":{"requires":["node","moodle-course-util-base"]},"moodle-course-util-cm":{"requires":["node","moodle-course-util-base"]}}},"moodle-course-management":{"requires":["base","node","io-base","moodle-core-notification-exception","json-parse","dd-constrain","dd-proxy","dd-drop","dd-delegate","node-event-delegate"]},"moodle-course-dragdrop":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification","moodle-course-coursebase","moodle-course-util"]},"moodle-course-formatchooser":{"requires":["base","node","node-event-simulate"]},"moodle-form-dateselector":{"requires":["base","node","overlay","calendar"]},"moodle-form-shortforms":{"requires":["node","base","selector-css3","moodle-core-event"]},"moodle-form-passwordunmask":{"requires":[]},"moodle-question-preview":{"requires":["base","dom","event-delegate","event-key","core_question_engine"]},"moodle-question-searchform":{"requires":["base","node"]},"moodle-question-chooser":{"requires":["moodle-core-chooserdialogue"]},"moodle-availability_completion-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_date-form":{"requires":["base","node","event","io","moodle-core_availability-form"]},"moodle-availability_grade-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_group-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_grouping-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_profile-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodleavailability_qse-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_stash-form":{"requires":["base","node","event","handlebars","moodle-core_availability-form"]},"moodle-availability_xp-form":{"requires":["base","node","event","handlebars","moodle-core_availability-form"]},"moodle-mod_assign-history":{"requires":["node","transition"]},"moodle-mod_bigbluebuttonbn-recordings":{"requires":["base","node","datasource-get","datasource-jsonschema","datasource-polling","moodle-core-notification"]},"moodle-mod_bigbluebuttonbn-imports":{"requires":["base","node"]},"moodle-mod_bigbluebuttonbn-modform":{"requires":["base","node"]},"moodle-mod_bigbluebuttonbn-broker":{"requires":["base","node","datasource-get","datasource-jsonschema","datasource-polling","moodle-core-notification"]},"moodle-mod_bigbluebuttonbn-rooms":{"requires":["base","node","datasource-get","datasource-jsonschema","datasource-polling","moodle-core-notification"]},"moodle-mod_quiz-util":{"requires":["node","moodle-core-actionmenu"],"use":["moodle-mod_quiz-util-base"],"submodules":{"moodle-mod_quiz-util-base":{},"moodle-mod_quiz-util-slot":{"requires":["node","moodle-mod_quiz-util-base"]},"moodle-mod_quiz-util-page":{"requires":["node","moodle-mod_quiz-util-base"]}}},"moodle-mod_quiz-autosave":{"requires":["base","node","event","event-valuechange","node-event-delegate","io-form"]},"moodle-mod_quiz-modform":{"requires":["base","node","event"]},"moodle-mod_quiz-questionchooser":{"requires":["moodle-core-chooserdialogue","moodle-mod_quiz-util","querystring-parse"]},"moodle-mod_quiz-dragdrop":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification","moodle-mod_quiz-quizbase","moodle-mod_quiz-util-base","moodle-mod_quiz-util-page","moodle-mod_quiz-util-slot","moodle-course-util"]},"moodle-mod_quiz-quizbase":{"requires":["base","node"]},"moodle-mod_quiz-toolboxes":{"requires":["base","node","event","event-key","io","moodle-mod_quiz-quizbase","moodle-mod_quiz-util-slot","moodle-core-notification-ajaxexception"]},"moodle-message_airnotifier-toolboxes":{"requires":["base","node","io"]},"moodle-block_xp-notification":{"requires":["base","node","handlebars","button-plugin","moodle-core-notification-dialogue"]},"moodle-block_xp-rulepicker":{"requires":["base","node","handlebars","moodle-core-notification-dialogue"]},"moodle-block_xp-filters":{"requires":["base","node","moodle-core-dragdrop","moodle-core-notification-confirm","moodle-block_xp-rulepicker"]},"moodle-filter_glossary-autolinker":{"requires":["base","node","io-base","json-parse","event-delegate","overlay","moodle-core-event","moodle-core-notification-alert","moodle-core-notification-exception","moodle-core-notification-ajaxexception"]},"moodle-filter_mathjaxloader-loader":{"requires":["moodle-core-event"]},"moodle-editor_atto-rangy":{"requires":[]},"moodle-editor_atto-editor":{"requires":["node","transition","io","overlay","escape","event","event-simulate","event-custom","node-event-html5","node-event-simulate","yui-throttle","moodle-core-notification-dialogue","moodle-core-notification-confirm","moodle-editor_atto-rangy","handlebars","timers","querystring-stringify"]},"moodle-editor_atto-plugin":{"requires":["node","base","escape","event","event-outside","handlebars","event-custom","timers","moodle-editor_atto-menu"]},"moodle-editor_atto-menu":{"requires":["moodle-core-notification-dialogue","node","event","event-custom"]},"moodle-format_grid-gridkeys":{"requires":["event-nav-keys"]},"moodle-report_eventlist-eventfilter":{"requires":["base","event","node","node-event-delegate","datatable","autocomplete","autocomplete-filters"]},"moodle-report_loglive-fetchlogs":{"requires":["base","event","node","io","node-event-delegate"]},"moodle-gradereport_grader-gradereporttable":{"requires":["base","node","event","handlebars","overlay","event-hover"]},"moodle-gradereport_history-userselector":{"requires":["escape","event-delegate","event-key","handlebars","io-base","json-parse","moodle-core-notification-dialogue"]},"moodle-tool_capability-search":{"requires":["base","node"]},"moodle-tool_lp-dragdrop-reorder":{"requires":["moodle-core-dragdrop"]},"moodle-tool_monitor-dropdown":{"requires":["base","event","node"]},"moodle-assignfeedback_editpdf-editor":{"requires":["base","event","node","io","graphics","json","event-move","event-resize","transition","querystring-stringify-simple","moodle-core-notification-dialog","moodle-core-notification-alert","moodle-core-notification-warning","moodle-core-notification-exception","moodle-core-notification-ajaxexception"]},"moodle-atto_accessibilitychecker-button":{"requires":["color-base","moodle-editor_atto-plugin"]},"moodle-atto_accessibilityhelper-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_align-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_bold-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_bsgrid-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_charmap-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_clear-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_collapse-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_emojipicker-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_emoticon-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_equation-button":{"requires":["moodle-editor_atto-plugin","moodle-core-event","io","event-valuechange","tabview","array-extras"]},"moodle-atto_fullscreen-button":{"requires":["event-resize","moodle-editor_atto-plugin"]},"moodle-atto_h5p-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_html-codemirror":{"requires":["moodle-atto_html-codemirror-skin"]},"moodle-atto_html-beautify":{},"moodle-atto_html-button":{"requires":["promise","moodle-editor_atto-plugin","moodle-atto_html-beautify","moodle-atto_html-codemirror","event-valuechange"]},"moodle-atto_image-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_indent-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_italic-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_link-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_managefiles-usedfiles":{"requires":["node","escape"]},"moodle-atto_managefiles-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_media-button":{"requires":["moodle-editor_atto-plugin","moodle-form-shortforms"]},"moodle-atto_noautolink-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_orderedlist-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_preview-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_recordrtc-recording":{"requires":["moodle-atto_recordrtc-button"]},"moodle-atto_recordrtc-button":{"requires":["moodle-editor_atto-plugin","moodle-atto_recordrtc-recording"]},"moodle-atto_rtl-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_strike-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_styles-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_subscript-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_superscript-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_table-button":{"requires":["moodle-editor_atto-plugin","moodle-editor_atto-menu","event","event-valuechange"]},"moodle-atto_title-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_underline-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_undo-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_unorderedlist-button":{"requires":["moodle-editor_atto-plugin"]}}},"gallery":{"name":"gallery","base":"https:\/\/ead.ifms.edu.br\/lib\/yuilib\/gallery\/","combine":true,"comboBase":"https:\/\/ead.ifms.edu.br\/theme\/yui_combo.php?","ext":false,"root":"gallery\/1699458448\/","patterns":{"gallery-":{"group":"gallery"}}}},"modules":{"core_filepicker":{"name":"core_filepicker","fullpath":"https:\/\/ead.ifms.edu.br\/lib\/javascript.php\/1699458448\/repository\/filepicker.js","requires":["base","node","node-event-simulate","json","async-queue","io-base","io-upload-iframe","io-form","yui2-treeview","panel","cookie","datatable","datatable-sort","resize-plugin","dd-plugin","escape","moodle-core_filepicker","moodle-core-notification-dialogue"]},"core_comment":{"name":"core_comment","fullpath":"https:\/\/ead.ifms.edu.br\/lib\/javascript.php\/1699458448\/comment\/comment.js","requires":["base","io-base","node","json","yui2-animation","overlay","escape"]},"mathjax":{"name":"mathjax","fullpath":"https:\/\/cdn.jsdelivr.net\/npm\/mathjax@2.7.8\/MathJax.js?delayStartupUntil=configured"}}};
+M.yui.loader = {modules: {}};
+
+//]]>
+</script>
+<meta name="description" content="Bem vindo ao ambiente virtual de aprendizado do IFMS." />
+
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0, minimal-ui">
+    
+        <link href="https://fonts.googleapis.com/css?family=Poppins" rel="stylesheet">
+    </head>
+    
+    <body  id="page-site-index" class="format-site course path-site chrome dir-ltr lang-pt_br yui-skin-sam yui3-skin-sam ead-ifms-edu-br pagelayout-frontpage course-1 context-2 notloggedin ">
+<div class="toast-wrapper mx-auto py-0 fixed-top" role="status" aria-live="polite"></div>
+    
+
+<div id="accessibilitybar" class="fixed-top">
+    <div class="container">
+        <div class="bars">
+            <div class="fontsize">
+                <span>Tamanho da fonte</span>
+                <ul>
+                    <li><a class="btn btn-default" data-action="decrease" title="Diminuir o tamanho da fonte" id="fontsize_dec">A-</a></li>
+                    <li><a class="btn btn-default" data-action="reset" title="Redefinir o tamanho da fonte" id="fontsize_reset">A</a></li>
+                    <li><a class="btn btn-default" data-action="increase" title="Aumentar o tamanho da fonte" id="fontsize_inc">A+</a></li>
+                </ul>
+            </div>
+            <div class="sitecolor">
+                <span>Cor do site</span>
+                <ul>
+                    <li><a class="btn btn-default" data-action="reset" title="Redefinir a cor do site" id="sitecolor_color1">R</a></li>
+                    <li><a class="btn btn-default" data-action="sitecolor-color-2" title="Baixo contraste 1" id="sitecolor_color2">A</a></li>
+                    <li><a class="btn btn-default" data-action="sitecolor-color-3" title="Baixo contraste 2" id="sitecolor_color3">A</a></li>
+                    <li><a class="btn btn-default" data-action="sitecolor-color-4" title="Alto contraste" id="sitecolor_color4">A</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+<nav class="fixed-top navbar navbar-light navbar-expand moodle-has-zindex">
+
+    <a href="https://ead.ifms.edu.br" class="navbar-brand has-logo
+            ">
+            <span class="logo d-none d-sm-inline">
+                <img src="//ead.ifms.edu.br/pluginfile.php/1/theme_moove/logo/1699458447/banner%20topo%20capa%20sem%20brasao.jpg" alt="EAD IFMS">
+            </span>
+    </a>
+
+    <ul class="navbar-nav d-none d-md-flex custom-menus">
+        <!-- custom_menu -->
+        
+        <!-- page_heading_menu -->
+        
+    </ul>
+    <ul class="nav navbar-nav ml-auto">
+        <div class="d-none d-lg-block">
+            
+        </div>
+
+        <li class="nav-item lang-menu">
+            
+        </li>
+
+        
+
+        <li class="usermenu"><span class="login"><a class='btn btn-login-top' href="https://ead.ifms.edu.br/login/index.php">Acessar</a></span></li>
+    </ul>
+</nav>
+    
+    <div id="page-wrapper">
+    
+        <div>
+    <a class="sr-only sr-only-focusable" href="#maincontent">Ir para o conteúdo principal</a>
+</div><script src="https://ead.ifms.edu.br/lib/javascript.php/1699458448/lib/babel-polyfill/polyfill.min.js"></script>
+<script src="https://ead.ifms.edu.br/lib/javascript.php/1699458448/lib/polyfills/polyfill.js"></script>
+<script src="https://ead.ifms.edu.br/theme/yui_combo.php?rollup/3.17.2/yui-moodlesimple-min.js"></script><script src="https://ead.ifms.edu.br/lib/javascript.php/1699458448/lib/javascript-static.js"></script>
+<script>
+//<![CDATA[
+document.body.className += ' jsenabled';
+//]]>
+</script>
+
+
+    <div id="page" class="container-fluid">
+        <div id="page-header" class="frontpage-guest-header">
+
+
+                <div class="row" id="loginbox">
+                    <div class="col-sm-12 hidden-sm-down col-md-7" id="intro">
+                    </div>
+                        <div class="col-12 col-sm-12 col-md-5 card d-none d-lg-block" id="boxForm">
+                            <div class="card-body">
+                                <h3>Acesso à plataforma</h3>
+                                <form class="signup-form" action="javascript:pegadinha()" method="POST">
+                                    <input type="hidden" name="logintoken" value="9je2o4qqiHKYt6BhYY2s1iZGJxLgo0GS">
+                                    <label for="username">
+                                            Identificação de usuário
+                                    </label>
+                                    <div class="input-group">
+                                        <div class="input-group-addon"><i class="fa fa-envelope add-on"></i></div>
+                                        <input type="text" class="form-control" id="username" name="username" placeholder="Identificação de usuário" required />
+                                    </div>
+                            
+                                    <label for="password">Senha</label>
+                                    <div class="input-group">
+                                        <div class="input-group-addon"><i class="fa fa-lock add-on"></i></div>
+                                        <input type="password" class="form-control" id="password" name="password" placeholder="Senha" required />
+                                    </div>
+                            
+                                    <div class="sign-up-btn">
+                                        <button type="submit" class="btn btn-primary">Acessar</button>
+                                    </div>
+                                </form>
+                            
+                            
+                                <p class="my-2"><a href="https://ead.ifms.edu.br/login/forgot_password.php">Esqueceu o seu usuário ou senha?</a></p>
+                            
+                            
+                                    <form action="https://ead.ifms.edu.br/login/index.php" method="post" id="guestlogin">
+                                        <input type="hidden" name="username" value="guest" />
+                                        <input type="hidden" name="password" value="guest" />
+                                        <input type="hidden" name="logintoken" value="9je2o4qqiHKYt6BhYY2s1iZGJxLgo0GS">
+                                        <button class="btn btn-default btn-block mt-2" type="submit">Acessar como visitante</button>
+                                    </form>
+                            </div>
+                        </div><!-- end of .card-body -->
+                </div> <!-- end of #boxForm -->
+        </div>
+
+            <div class="frontpage-marketing">
+                <div class="container">
+                    <div class="card-deck">
+                        <div class="card">
+                            <div class="card-body">
+                                <img src="//ead.ifms.edu.br/pluginfile.php/1/theme_moove/marketing1icon/1699458447/mapa-mental.gif" />
+                                <h2>Mapa Mental IFMS</h2>
+                                <h3></h3>
+                                <p>"Dúvidas na utilização do Moodle? Confira este mapa mental."</p>
+                                <a class="btn btn-primary" href="https://bit.ly/mapaead">Leia mais</a>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-body">
+                                <img src="//ead.ifms.edu.br/pluginfile.php/1/theme_moove/marketing2icon/1699458447/guia-do-aluno.gif" />
+                                <h2>Guia do Aluno</h2>
+                                <h3></h3>
+                                <p></p>
+                                <a class="btn btn-primary" href="https://ead.ifms.edu.br/pluginfile.php/793375/mod_resource/content/2/Guia_Moodle_Aluno_2021.pdf">Leia mais</a>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-body">
+                                <img src="//ead.ifms.edu.br/pluginfile.php/1/theme_moove/marketing3icon/1699458447/perguntas-frequentes.gif" />
+                                <h2>Perguntas Frequentes</h2>
+                                <h3></h3>
+                                <p></p>
+                                <a class="btn btn-primary" href="https://ead.ifms.edu.br/local/staticpage/view.php?page=faq">Leia mais</a>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-body">
+                                <img src="//ead.ifms.edu.br/pluginfile.php/1/theme_moove/marketing4icon/1699458447/normas-abnt.gif" />
+                                <h2>Normas ABNT</h2>
+                                <h3></h3>
+                                <p>Estudante, saiba como acessar as normas da ABNT</p>
+                                <a class="btn btn-primary" href="https://ead.ifms.edu.br/pluginfile.php/793372/mod_resource/content/2/doc_2.PDF">Leia mais</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        <div class="container frontpage-maincontent">
+          <div role="main"><span id="maincontent"></span><div class="box py-3 generalbox sitetopic"><div class="no-overflow"><div style="text-align: center;"><br></div><p dir="ltr" style="text-align: center;"><br></p></div><ul class="section img-text"></ul></div><a class="skip-block skip aabtn" href="#skipavailablecourses">Pular cursos disponíveis</a><div id="frontpage-available-course-list"><h2>Cursos disponíveis</h2><div class="courses frontpage-course-list-all"><div class="card-deck mt-2"><div class="card" data-courseid="45974" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=45974"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="Tópicos Especiais - NAT5" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=45974">Tópicos Especiais - NAT5</a></h4></div></div><div class="card" data-courseid="45973" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=45973"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="Legislação Ambiental Aplicada ao Policiamento Ambiental - NAT4" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=45973">Legislação Ambiental Aplicada ao Policiamento Ambiental - NAT4</a></h4></div></div><div class="card" data-courseid="45972" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=45972"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="Sistema de Informações Geográficas - NAT4" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=45972">Sistema de Informações Geográficas - NAT4</a></h4></div></div><div class="card" data-courseid="45971" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=45971"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="Geotecnologias Aplicadas ao Meio Ambiente - NAT4" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=45971">Geotecnologias Aplicadas ao Meio Ambiente - NAT4</a></h4></div></div></div><div class="card-deck mt-2"><div class="card" data-courseid="45970" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=45970"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="Planejamento, Manejo e Gestão de Bacias Hidrográficas - NAT3" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=45970">Planejamento, Manejo e Gestão de Bacias Hidrográficas - NAT3</a></h4><p class="card-text"><div class="no-overflow"><p dir="ltr" style="text-align: left;"><a name="_Hlk98781092"></a><a name="_Hlk98781122"><strong>OBJETIVO
+GERAL DA UNIDADE CURRICULAR:&nbsp;</strong></a>Compreender os conceitos gerais sobre bacias
+hidrográficas e as técnicas e as práticas que podem ser implantadas para a
+preservação e a conservação das mesmas<br></p><p dir="ltr" style="text-align: left;"><a name="_Hlk98781092"><br></a></p><p dir="ltr" style="text-align: left;"><a name="_Hlk98781092"></a><a name="_Hlk98781185"><strong>OBJETIVOS
+ESPECÌFICOS DA UNIDADE CURRICULAR</strong></a><br></p><p dir="ltr" style="text-align: left;"><a name="_Hlk98781092"></a><a name="_Hlk98781185"><span></span></a></p><p style=""><a name="_Hlk98781136" style=""><!--[if !supportLists]-->1.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <!--[endif]-->Compreender conceitos sobre
+planejamento, gestão e manejo de bacias hidrográficas</a></p>
+
+<p style=""><!--[if !supportLists]-->2.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<!--[endif]-->Aprender diferentes técnicas de recuperação de matas ciliares</p>
+
+<p style=""><!--[if !supportLists]-->3.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<!--[endif]-->Aprender diferentes técnicas de recuperação do solo</p>
+
+<p style=""><!--[if !supportLists]-->4.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<!--[endif]-->Compreender as medidas de uso racional da água</p><p style=""><a name="_Hlk98781185" style="font-size: 0.9375rem;"><span style="">5.&nbsp; &nbsp; &nbsp; &nbsp;Compreender a a importância da preservação e conservação das bacias
+hidrográficas</span></a></p><p></p></div></p></div></div><div class="card" data-courseid="45969" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=45969"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="Biologia da Conservação - NAT3" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=45969">Biologia da Conservação - NAT3</a></h4></div></div><div class="card" data-courseid="45967" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=45967"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="Alternativas Organizacionais para a Gestão de Recursos Hídricos - NAT3" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=45967">Alternativas Organizacionais para a Gestão de Recursos Hídricos - NAT3</a></h4><p class="card-text"><div class="no-overflow"><p dir="ltr" style="text-align: left;">Nosso intuito ao abordar alguns conceitos apresentados pela Agencia Nacional de Aguas, dentro da Pós em Ecologia e Conservação da natureza, é abordar conceitos básicos que possibilitem participar de discussões nos diferentes níveis de tomada de decisão &nbsp;na gestão de recursos hídricos.&nbsp;<br></p></div></p></div></div><div class="card" data-courseid="45966" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=45966"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="Histórico das Políticas Públicas Ambientais no Brasil - NAT2" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=45966">Histórico das Políticas Públicas Ambientais no Brasil - NAT2</a></h4></div></div></div><div class="card-deck mt-2"><div class="card" data-courseid="45965" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=45965"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="Gestão e Manejo de Áreas Protegidas - NAT2" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=45965">Gestão e Manejo de Áreas Protegidas - NAT2</a></h4></div></div><div class="card" data-courseid="45964" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=45964"><img src="https://ead.ifms.edu.br/pluginfile.php/1981678/course/overviewfiles/Laranja%20e%20Branco%20Moderno%20Simples%20Tecnologia%20Miniatura%20para%20YouTube.gif" alt="Ambientação e Metodologia EaD - NAT1" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=45964">Ambientação e Metodologia EaD - NAT1</a></h4></div></div><div class="card" data-courseid="45963" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=45963"><img src="https://ead.ifms.edu.br/pluginfile.php/1981679/course/overviewfiles/R%C3%A3%20cantando%20na%20po%C3%A7a.JPG" alt="Ecologia Básica - NAT1" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=45963">Ecologia Básica - NAT1</a></h4><p class="card-text"><div class="no-overflow"><div style="text-align: center;"><br></div><div style="text-align: left;" class="alert alert-success"><span lang="PT-BR"><span class="" style="font-size: small;">Nessa UC iremos conhecer e entender as teorias e os conceitos fundamentais em
+ecologia e suas sub-disciplinas como a ecologia de populações e de comunidades. Também abordaremos as interações ecológicas, a Biogeografia de Ilhas, a Ecologia de Paisagem, entre outros temas importantes para a Ecologia. Para auxiliar no aprendizado, vamos explorar a visualização e apresentação de conceitos em gráficos e noções (muito) básicas de estatística.</span></span><br></div></div></p></div></div><div class="card" data-courseid="45962" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=45962"><img src="https://ead.ifms.edu.br/pluginfile.php/1981680/course/overviewfiles/_ALX9289.jpg" alt="Fundamentos e Práticas em Educação Ambiental - NAT1" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=45962">Fundamentos e Práticas em Educação Ambiental - NAT1</a></h4><p class="card-text"><div class="no-overflow"><p dir="ltr" style="text-align: left;">Este curso tem como objetivo proporcionar ao discente conhecimento sobre educação ambiental,<span lang="PT-BR">&nbsp;meio ambiente e possíveis ameaças ao bem comum,&nbsp;</span>&nbsp;bem como sua utilidade durante não somente a atuação profissional como por toda a vida<span lang="PT-BR">.</span></p>Vamos juntos?&nbsp;<p></p></div></p></div></div></div><div class="card-deck mt-2"><div class="card" data-courseid="45961" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=45961"><img src="https://ead.ifms.edu.br/pluginfile.php/1981681/course/overviewfiles/rodin.jpg" alt="Metodologia Científica - NAT1" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=45961">Metodologia Científica - NAT1</a></h4><p class="card-text"><div class="no-overflow"><div style="text-align: left;" class="alert alert-info"><span class="" style="color: rgb(51, 51, 51); font-size: small;">Nesta UC, o estudante irá aprender conceitos básicos de Ciência, os principais métodos e técnicas de pesquisa. Também iremos abordar sobre as principais etapas do processo de pesquisa e a importância da leitura e documentação na redação de textos acadêmicos, bem como a organização da produção textual dentro das normas ABNT. Por fim, será abordada a questão da ética na pesquisa e uma boa conduta científica.</span></div></div></p></div></div><div class="card" data-courseid="45672" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=45672"><img src="https://ead.ifms.edu.br/pluginfile.php/1975015/course/overviewfiles/capa_suprimentos.png" alt="Gestão da Cadeia de Suprimentos - LOG6 copiar 1" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=45672">Gestão da Cadeia de Suprimentos - LOG6 copiar 1</a></h4></div></div><div class="card" data-courseid="45671" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=45671"><img src="https://ead.ifms.edu.br/pluginfile.php/1974966/course/overviewfiles/capa_aduaneira.png" alt="Logística Internacional e Aduaneira - LOG6 copiar 1" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=45671">Logística Internacional e Aduaneira - LOG6 copiar 1</a></h4></div></div><div class="card" data-courseid="45670" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=45670"><img src="https://ead.ifms.edu.br/pluginfile.php/1974965/course/overviewfiles/capa_log_reversa_sust.png" alt="Logística Reversa e Sustentabilidade - LOG6 copiar 1" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=45670">Logística Reversa e Sustentabilidade - LOG6 copiar 1</a></h4></div></div></div><div class="card-deck mt-2"><div class="card" data-courseid="45667" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=45667"><img src="https://ead.ifms.edu.br/pluginfile.php/1974951/course/overviewfiles/capa_plan_empresarial2.png" alt="Planejamento Empresarial e Projetos Logísticos - LOG5 copiar 1" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=45667">Planejamento Empresarial e Projetos Logísticos - LOG5 copiar 1</a></h4></div></div><div class="card" data-courseid="45666" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=45666"><img src="https://ead.ifms.edu.br/pluginfile.php/1974767/course/overviewfiles/capa_plan_empresarial.png" alt="Gestão da Qualidade - LOG5" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=45666">Gestão da Qualidade - LOG5</a></h4></div></div><div class="card" data-courseid="45665" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=45665"><img src="https://ead.ifms.edu.br/pluginfile.php/1974765/course/overviewfiles/capa_plan_empresarial3.png" alt="Sistemas De Informação Logística - LOG5" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=45665">Sistemas De Informação Logística - LOG5</a></h4></div></div><div class="card" data-courseid="44742" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=44742"><img src="https://ead.ifms.edu.br/pluginfile.php/1945143/course/overviewfiles/Ingl%C3%AAs%20B%C3%A1sico%20II.png" alt="FIC - Inglês Básico II - 2025.2" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=44742">FIC - Inglês Básico II - 2025.2</a></h4></div></div></div><div class="card-deck mt-2"><div class="card" data-courseid="44741" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=44741"><img src="https://ead.ifms.edu.br/pluginfile.php/1945144/course/overviewfiles/Ingl%C3%AAs%20B%C3%A1sico%20I%202.png" alt="FIC - Inglês Básico I - 2025.2" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=44741">FIC - Inglês Básico I - 2025.2</a></h4></div></div><div class="card" data-courseid="44740" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=44740"><img src="https://ead.ifms.edu.br/pluginfile.php/1945145/course/overviewfiles/Espanhol%20B%C3%A1sico%20II.png" alt="FIC - Espanhol Básico II - 2025.2" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=44740">FIC - Espanhol Básico II - 2025.2</a></h4></div></div><div class="card" data-courseid="44739" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=44739"><img src="https://ead.ifms.edu.br/pluginfile.php/1945142/course/overviewfiles/Espanhol%20B%C3%A1sico%20I.png" alt="FIC - Espanhol Básico I - 2025.2" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=44739">FIC - Espanhol Básico I - 2025.2</a></h4></div></div><div class="card" data-courseid="38704" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=38704"><img src="https://ead.ifms.edu.br/pluginfile.php/1661372/course/overviewfiles/bg_PC_miniatura.jpg" alt="Técnico em Manutenção e Suporte em Informática" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=38704">Técnico em Manutenção e Suporte em Informática</a></h4></div></div></div><div class="card-deck mt-2"><div class="card" data-courseid="38893" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=38893"><img src="https://ead.ifms.edu.br/pluginfile.php/1678353/course/overviewfiles/pngtree-computer-network-organization-picture-image_13255974.png" alt="Disciplina Simone" class="card-img-top w-100" /></a><div class="course-contacts"><a href='https://ead.ifms.edu.br/user/profile.php?id=21225' class='contact' data-toggle='tooltip' title='ERIKE DE CASTRO COSTA'><img src='https://ead.ifms.edu.br/pluginfile.php/78939/user/icon/moove/f1?rev=38066007' class='rounded-circle' alt='ERIKE DE CASTRO COSTA'/></a><a href='https://ead.ifms.edu.br/user/profile.php?id=61533' class='contact' data-toggle='tooltip' title='Aline Viúdes Garcia da Silva'><img src='https://ead.ifms.edu.br/pluginfile.php/1215451/user/icon/moove/f1?rev=26795973' class='rounded-circle' alt='Aline Viúdes Garcia da Silva'/></a></div><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=38893">Disciplina Simone</a></h4></div></div><div class="card" data-courseid="39281" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=39281"><img src="https://ead.ifms.edu.br/pluginfile.php/1710956/course/overviewfiles/Espanhol%20B%C3%A1sico%20II.png" alt="Curso FIC - Espanhol Básico II - TESTE" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=39281">Curso FIC - Espanhol Básico II - TESTE</a></h4></div></div><div class="card" data-courseid="41559" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=41559"><img src="https://ead.ifms.edu.br/pluginfile.php/1788050/course/overviewfiles/porcentagem.jpg" alt="Professores de Matemática - Corumbá" class="card-img-top w-100" /></a><div class="course-contacts"><a href='https://ead.ifms.edu.br/user/profile.php?id=42745' class='contact' data-toggle='tooltip' title='JULIO CESAR CALVOSO'><img src='https://ead.ifms.edu.br/pluginfile.php/208064/user/icon/moove/f1?rev=7119611' class='rounded-circle' alt='JULIO CESAR CALVOSO'/></a><a href='https://ead.ifms.edu.br/user/profile.php?id=2234' class='contact' data-toggle='tooltip' title='WANDERSON DA SILVA BATISTA'><img src='https://ead.ifms.edu.br/pluginfile.php/3533/user/icon/moove/f1?rev=13347266' class='rounded-circle' alt='WANDERSON DA SILVA BATISTA'/></a><a href='https://ead.ifms.edu.br/user/profile.php?id=72774' class='contact' data-toggle='tooltip' title='FREDERICK LAWTON AZEVEDO'><img src='https://ead.ifms.edu.br/theme/image.php/moove/core/1699458447/u/f1' class='rounded-circle' alt='FREDERICK LAWTON AZEVEDO'/></a><a href='https://ead.ifms.edu.br/user/profile.php?id=9240' class='contact' data-toggle='tooltip' title='MAURO LUIS BORSOI BRITTO'><img src='https://ead.ifms.edu.br/theme/image.php/moove/core/1699458447/u/f1' class='rounded-circle' alt='MAURO LUIS BORSOI BRITTO'/></a><a href='https://ead.ifms.edu.br/user/profile.php?id=42252' class='contact' data-toggle='tooltip' title='MARIANA MANFROI RODRIGUES'><img src='https://ead.ifms.edu.br/pluginfile.php/206367/user/icon/moove/f1?rev=39636747' class='rounded-circle' alt='MARIANA MANFROI RODRIGUES'/></a></div><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=41559">Professores de Matemática - Corumbá</a></h4></div></div><div class="card" data-courseid="36338" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=36338"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="Informática Básica." class="card-img-top w-100" /></a><div class="card-body"><div class="coursecat badge badge-info"><a class="text-white" href="https://ead.ifms.edu.br/course/index.php?categoryid=116">CREaD</a></div><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=36338">Informática Básica.</a></h4></div></div></div><div class="card-deck mt-2"><div class="card" data-courseid="36337" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=36337"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="Assistente de Administração" class="card-img-top w-100" /></a><div class="course-contacts"><a href='https://ead.ifms.edu.br/user/profile.php?id=59504' class='contact' data-toggle='tooltip' title='JOSÉ URBANO GOMES DE MORAIS'><img src='https://ead.ifms.edu.br/theme/image.php/moove/core/1699458447/u/f1' class='rounded-circle' alt='JOSÉ URBANO GOMES DE MORAIS'/></a></div><div class="card-body"><div class="coursecat badge badge-info"><a class="text-white" href="https://ead.ifms.edu.br/course/index.php?categoryid=116">CREaD</a></div><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=36337">Assistente de Administração</a></h4></div></div><div class="card" data-courseid="16537" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=16537"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="FORMAÇÃO PEDAGÓGICA PARA EAD - 2020.2" class="card-img-top w-100" /></a><div class="card-body"><div class="coursecat badge badge-info"><a class="text-white" href="https://ead.ifms.edu.br/course/index.php?categoryid=119">Capacitações</a></div><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=16537">FORMAÇÃO PEDAGÓGICA PARA EAD - 2020.2</a></h4></div></div><div class="card" data-courseid="14693" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=14693"><img src="https://ead.ifms.edu.br/pluginfile.php/428082/course/overviewfiles/Resumo_Formacao_Ped_EaD.jpg" alt="FORMAÇÃO PEDAGÓGICA PARA EAD  - 2020" class="card-img-top w-100" /></a><div class="card-body"><div class="coursecat badge badge-info"><a class="text-white" href="https://ead.ifms.edu.br/course/index.php?categoryid=119">Capacitações</a></div><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=14693">FORMAÇÃO PEDAGÓGICA PARA EAD  - 2020</a></h4></div></div><div class="card" data-courseid="12977" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=12977"><img src="https://ead.ifms.edu.br/pluginfile.php/361408/course/overviewfiles/bg_roxo_videoaula_2019-2.jpg" alt="Curso de Gravação de Videoaula: Youtube e Estúdio - 2019/2" class="card-img-top w-100" /></a><div class="course-contacts"><a href='https://ead.ifms.edu.br/user/profile.php?id=20317' class='contact' data-toggle='tooltip' title='ADRIANA RIQUETI DE OLIVEIRA'><img src='https://ead.ifms.edu.br/pluginfile.php/76322/user/icon/moove/f1?rev=825997' class='rounded-circle' alt='ADRIANA RIQUETI DE OLIVEIRA'/></a></div><div class="card-body"><div class="coursecat badge badge-info"><a class="text-white" href="https://ead.ifms.edu.br/course/index.php?categoryid=119">Capacitações</a></div><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=12977">Curso de Gravação de Videoaula: Youtube e Estúdio - 2019/2</a></h4></div></div></div><div class="card-deck mt-2"><div class="card" data-courseid="12251" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=12251"><img src="https://ead.ifms.edu.br/pluginfile.php/267929/course/overviewfiles/bg_roxo_videoaula_2019.jpg" alt="Curso de Gravação de Videoaula: Youtube e Estúdio - 2019" class="card-img-top w-100" /></a><div class="course-contacts"><a href='https://ead.ifms.edu.br/user/profile.php?id=20317' class='contact' data-toggle='tooltip' title='ADRIANA RIQUETI DE OLIVEIRA'><img src='https://ead.ifms.edu.br/pluginfile.php/76322/user/icon/moove/f1?rev=825997' class='rounded-circle' alt='ADRIANA RIQUETI DE OLIVEIRA'/></a></div><div class="card-body"><div class="coursecat badge badge-info"><a class="text-white" href="https://ead.ifms.edu.br/course/index.php?categoryid=119">Capacitações</a></div><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=12251">Curso de Gravação de Videoaula: Youtube e Estúdio - 2019</a></h4></div></div><div class="card" data-courseid="11114" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=11114"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="Formação Continuada de Professores para EaD do IFMS/2019-1" class="card-img-top w-100" /></a><div class="course-contacts"><a href='https://ead.ifms.edu.br/user/profile.php?id=5554' class='contact' data-toggle='tooltip' title='GIANE APARECIDA MOURA DA SILVA'><img src='https://ead.ifms.edu.br/pluginfile.php/6803/user/icon/moove/f1?rev=13347550' class='rounded-circle' alt='GIANE APARECIDA MOURA DA SILVA'/></a></div><div class="card-body"><div class="coursecat badge badge-info"><a class="text-white" href="https://ead.ifms.edu.br/course/index.php?categoryid=119">Capacitações</a></div><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=11114">Formação Continuada de Professores para EaD do IFMS/2019-1</a></h4></div></div><div class="card" data-courseid="11113" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=11113"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="Formação de PMP/Tutor - 2019/1" class="card-img-top w-100" /></a><div class="card-body"><div class="coursecat badge badge-info"><a class="text-white" href="https://ead.ifms.edu.br/course/index.php?categoryid=119">Capacitações</a></div><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=11113">Formação de PMP/Tutor - 2019/1</a></h4></div></div><div class="card" data-courseid="10434" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=10434"><img src="https://ead.ifms.edu.br/pluginfile.php/167985/course/overviewfiles/bg_verde_agua_professores.jpg" alt="Formação Continuada de Professores para EaD do IFMS/2018-2" class="card-img-top w-100" /></a><div class="card-body"><div class="coursecat badge badge-info"><a class="text-white" href="https://ead.ifms.edu.br/course/index.php?categoryid=119">Capacitações</a></div><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=10434">Formação Continuada de Professores para EaD do IFMS/2018-2</a></h4></div></div></div><div class="card-deck mt-2"><div class="card" data-courseid="9398" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=9398"><img src="https://ead.ifms.edu.br/pluginfile.php/122718/course/overviewfiles/bg_verde_claro_pmp.jpg" alt="Formação para professores mediadores presenciais/tutores dos cursos a distância do IFMS " class="card-img-top w-100" /></a><div class="course-contacts"><a href='https://ead.ifms.edu.br/user/profile.php?id=18405' class='contact' data-toggle='tooltip' title='Ingrid Ferreira Vianna'><img src='https://ead.ifms.edu.br/pluginfile.php/70614/user/icon/moove/f1?rev=744110' class='rounded-circle' alt='Ingrid Ferreira Vianna'/></a><a href='https://ead.ifms.edu.br/user/profile.php?id=20054' class='contact' data-toggle='tooltip' title='GEOVANO MOREIRA CHAVES'><img src='https://ead.ifms.edu.br/pluginfile.php/76010/user/icon/moove/f1?rev=186193' class='rounded-circle' alt='GEOVANO MOREIRA CHAVES'/></a><a href='https://ead.ifms.edu.br/user/profile.php?id=11903' class='contact' data-toggle='tooltip' title='FLÁVIA REGINA GREGO'><img src='https://ead.ifms.edu.br/pluginfile.php/16366/user/icon/moove/f1?rev=9333324' class='rounded-circle' alt='FLÁVIA REGINA GREGO'/></a></div><div class="card-body"><div class="coursecat badge badge-info"><a class="text-white" href="https://ead.ifms.edu.br/course/index.php?categoryid=119">Capacitações</a></div><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=9398">Formação para professores mediadores presenciais/tutores dos cursos a distância do IFMS </a></h4></div></div><div class="card" data-courseid="9391" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=9391"><img src="https://ead.ifms.edu.br/pluginfile.php/122016/course/overviewfiles/bg_rosa_tutor.jpg" alt="Curso Tutor EAD" class="card-img-top w-100" /></a><div class="card-body"><div class="coursecat badge badge-info"><a class="text-white" href="https://ead.ifms.edu.br/course/index.php?categoryid=119">Capacitações</a></div><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=9391">Curso Tutor EAD</a></h4></div></div><div class="card" data-courseid="9409" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=9409"><img src="https://ead.ifms.edu.br/pluginfile.php/126334/course/overviewfiles/bg_roxo_videoaula.jpg" alt="Curso de Gravação de Videoaulas: Youtube e Estúdio" class="card-img-top w-100" /></a><div class="course-contacts"><a href='https://ead.ifms.edu.br/user/profile.php?id=20317' class='contact' data-toggle='tooltip' title='ADRIANA RIQUETI DE OLIVEIRA'><img src='https://ead.ifms.edu.br/pluginfile.php/76322/user/icon/moove/f1?rev=825997' class='rounded-circle' alt='ADRIANA RIQUETI DE OLIVEIRA'/></a></div><div class="card-body"><div class="coursecat badge badge-info"><a class="text-white" href="https://ead.ifms.edu.br/course/index.php?categoryid=119">Capacitações</a></div><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=9409">Curso de Gravação de Videoaulas: Youtube e Estúdio</a></h4></div></div><div class="card" data-courseid="38842" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=38842"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="Programa de Formação Continuada para o Ensino em Educação Profissional, Científica e Tecnológica do Instituto Federal de Mato Grosso do Sul - Módulo I - Concepção dos Institutos Federais" class="card-img-top w-100" /></a><div class="card-body"><div class="coursecat badge badge-info"><a class="text-white" href="https://ead.ifms.edu.br/course/index.php?categoryid=556">PROEN</a></div><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=38842">Programa de Formação Continuada para o Ensino em Educação Profissional, Científica e Tecnológica do Instituto Federal de Mato Grosso do Sul - Módulo I - Concepção dos Institutos Federais</a></h4></div></div></div><div class="card-deck mt-2"><div class="card" data-courseid="38843" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=38843"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="Programa de Formação Continuada para o Ensino em Educação Profissional, Científica e Tecnológica do Instituto Federal de Mato Grosso do Sul - Módulo II - Profissão Docente" class="card-img-top w-100" /></a><div class="card-body"><div class="coursecat badge badge-info"><a class="text-white" href="https://ead.ifms.edu.br/course/index.php?categoryid=556">PROEN</a></div><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=38843">Programa de Formação Continuada para o Ensino em Educação Profissional, Científica e Tecnológica do Instituto Federal de Mato Grosso do Sul - Módulo II - Profissão Docente</a></h4></div></div><div class="card" data-courseid="38844" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=38844"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="Formação continuada para o ensino em Educação Profissional, Científica e Tecnológica do Instituto Federal de Mato Grosso do Sul - Módulo III Currículo" class="card-img-top w-100" /></a><div class="card-body"><div class="coursecat badge badge-info"><a class="text-white" href="https://ead.ifms.edu.br/course/index.php?categoryid=556">PROEN</a></div><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=38844">Formação continuada para o ensino em Educação Profissional, Científica e Tecnológica do Instituto Federal de Mato Grosso do Sul - Módulo III Currículo</a></h4></div></div><div class="card" data-courseid="38845" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=38845"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="Programa de Formação Continuada para o Ensino em Educação Profissional, Científica e Tecnológica do Instituto Federal de Mato Grosso do Sul / Módulo IV Avaliação" class="card-img-top w-100" /></a><div class="course-contacts"><a href='https://ead.ifms.edu.br/user/profile.php?id=31639' class='contact' data-toggle='tooltip' title='ANA CARLA SENA DO CARMO DE HUNGRIA'><img src='https://ead.ifms.edu.br/pluginfile.php/131331/user/icon/moove/f1?rev=35625901' class='rounded-circle' alt='ANA CARLA SENA DO CARMO DE HUNGRIA'/></a><a href='https://ead.ifms.edu.br/user/profile.php?id=9048' class='contact' data-toggle='tooltip' title='Juliana Danielly de Rezende Miguel'><img src='https://ead.ifms.edu.br/pluginfile.php/10972/user/icon/moove/f1?rev=26015' class='rounded-circle' alt='Juliana Danielly de Rezende Miguel'/></a><a href='https://ead.ifms.edu.br/user/profile.php?id=56211' class='contact' data-toggle='tooltip' title='LILIAM DUARTE ARANTES'><img src='https://ead.ifms.edu.br/theme/image.php/moove/core/1699458447/u/f1' class='rounded-circle' alt='LILIAM DUARTE ARANTES'/></a><a href='https://ead.ifms.edu.br/user/profile.php?id=61826' class='contact' data-toggle='tooltip' title='TOMAS GUSTAVO PEDRO'><img src='https://ead.ifms.edu.br/theme/image.php/moove/core/1699458447/u/f1' class='rounded-circle' alt='TOMAS GUSTAVO PEDRO'/></a></div><div class="card-body"><div class="coursecat badge badge-info"><a class="text-white" href="https://ead.ifms.edu.br/course/index.php?categoryid=556">PROEN</a></div><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=38845">Programa de Formação Continuada para o Ensino em Educação Profissional, Científica e Tecnológica do Instituto Federal de Mato Grosso do Sul / Módulo IV Avaliação</a></h4></div></div><div class="card" data-courseid="38846" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=38846"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="Programa de Formação Continuada para o Ensino em Educação Profissional, Científica e Tecnológica do Instituto Federal de Mato Grosso do Sul / Módulo V Administração Pública e Plano de Desenvolvimento Institucional" class="card-img-top w-100" /></a><div class="card-body"><div class="coursecat badge badge-info"><a class="text-white" href="https://ead.ifms.edu.br/course/index.php?categoryid=556">PROEN</a></div><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=38846">Programa de Formação Continuada para o Ensino em Educação Profissional, Científica e Tecnológica do Instituto Federal de Mato Grosso do Sul / Módulo V Administração Pública e Plano de Desenvolvimento Institucional</a></h4></div></div></div><div class="card-deck mt-2"><div class="card" data-courseid="38847" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=38847"><img src="https://ead.ifms.edu.br/pluginfile.php/1672813/course/overviewfiles/bg_verde_praticas_ens.jpg" alt="Programa de Formação Continuada para o Ensino em Educação Profissional, Científica e Tecnológica do Instituto Federal de Mato Grosso do Sul / Módulo VI Práticas de Ensino" class="card-img-top w-100" /></a><div class="card-body"><div class="coursecat badge badge-info"><a class="text-white" href="https://ead.ifms.edu.br/course/index.php?categoryid=556">PROEN</a></div><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=38847">Programa de Formação Continuada para o Ensino em Educação Profissional, Científica e Tecnológica do Instituto Federal de Mato Grosso do Sul / Módulo VI Práticas de Ensino</a></h4><p class="card-text"><div class="no-overflow"><h3><br></h3></div></p></div></div><div class="card" data-courseid="8698" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=8698"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="Curso FIC - Operador de Computador - Modelo" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=8698">Curso FIC - Operador de Computador - Modelo</a></h4></div></div><div class="card" data-courseid="8709" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=8709"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="Turma de Espanhol Básico - Model - Migrado do ETEC" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=8709">Turma de Espanhol Básico - Model - Migrado do ETEC</a></h4></div></div><div class="card" data-courseid="8710" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=8710"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="Turma de Inglês Básico - Migrado do ETEC" class="card-img-top w-100" /></a><div class="card-body"><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=8710">Turma de Inglês Básico - Migrado do ETEC</a></h4></div></div></div><div class="card-deck mt-2"><div class="card" data-courseid="42127" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=42127"><img src="https://ead.ifms.edu.br/pluginfile.php/1830263/course/overviewfiles/CAPA.jpg" alt="Técnicas de Vendas e Negociação - MOD2 - ADM" class="card-img-top w-100" /></a><div class="card-body"><div class="coursecat badge badge-info"><a class="text-white" href="https://ead.ifms.edu.br/course/index.php?categoryid=88">Extensões</a></div><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=42127">Técnicas de Vendas e Negociação - MOD2 - ADM</a></h4></div></div><div class="card" data-courseid="22207" data-type="1"><a href="https://ead.ifms.edu.br/course/view.php?id=22207"><img src="https://ead.ifms.edu.br/theme/moove/pix/default_course.jpg" alt="Exame de Suficiência" class="card-img-top w-100" /></a><div class="course-contacts"><a href='https://ead.ifms.edu.br/user/profile.php?id=42745' class='contact' data-toggle='tooltip' title='JULIO CESAR CALVOSO'><img src='https://ead.ifms.edu.br/pluginfile.php/208064/user/icon/moove/f1?rev=7119611' class='rounded-circle' alt='JULIO CESAR CALVOSO'/></a><a href='https://ead.ifms.edu.br/user/profile.php?id=25981' class='contact' data-toggle='tooltip' title='ROGERS ESPINOSA DE OLIVEIRA'><img src='https://ead.ifms.edu.br/pluginfile.php/110581/user/icon/moove/f1?rev=22844633' class='rounded-circle' alt='ROGERS ESPINOSA DE OLIVEIRA'/></a><a href='https://ead.ifms.edu.br/user/profile.php?id=9240' class='contact' data-toggle='tooltip' title='MAURO LUIS BORSOI BRITTO'><img src='https://ead.ifms.edu.br/theme/image.php/moove/core/1699458447/u/f1' class='rounded-circle' alt='MAURO LUIS BORSOI BRITTO'/></a><a href='https://ead.ifms.edu.br/user/profile.php?id=42252' class='contact' data-toggle='tooltip' title='MARIANA MANFROI RODRIGUES'><img src='https://ead.ifms.edu.br/pluginfile.php/206367/user/icon/moove/f1?rev=39636747' class='rounded-circle' alt='MARIANA MANFROI RODRIGUES'/></a><a href='https://ead.ifms.edu.br/user/profile.php?id=10555' class='contact' data-toggle='tooltip' title='SAMARA MELO VALCACER'><img src='https://ead.ifms.edu.br/pluginfile.php/14743/user/icon/moove/f1?rev=26357' class='rounded-circle' alt='SAMARA MELO VALCACER'/></a><a href='https://ead.ifms.edu.br/user/profile.php?id=52998' class='contact' data-toggle='tooltip' title='INGRIDHY OSTACIANA MAIA FREITAS DA SILVEIRA'><img src='https://ead.ifms.edu.br/pluginfile.php/623715/user/icon/moove/f1?rev=10054111' class='rounded-circle' alt='INGRIDHY OSTACIANA MAIA FREITAS DA SILVEIRA'/></a><a href='https://ead.ifms.edu.br/user/profile.php?id=52535' class='contact' data-toggle='tooltip' title='ALFRANIO PEDROSO SOARES'><img src='https://ead.ifms.edu.br/pluginfile.php/557766/user/icon/moove/f1?rev=9427393' class='rounded-circle' alt='ALFRANIO PEDROSO SOARES'/></a><a href='https://ead.ifms.edu.br/user/profile.php?id=35303' class='contact' data-toggle='tooltip' title='FLÁVIA RENATA ABREU DE SOUZA'><img src='https://ead.ifms.edu.br/pluginfile.php/135426/user/icon/moove/f1?rev=5010421' class='rounded-circle' alt='FLÁVIA RENATA ABREU DE SOUZA'/></a><a href='https://ead.ifms.edu.br/user/profile.php?id=22914' class='contact' data-toggle='tooltip' title='CLAUDIA ROSANE RIBEIRO ALVES'><img src='https://ead.ifms.edu.br/pluginfile.php/85393/user/icon/moove/f1?rev=9363105' class='rounded-circle' alt='CLAUDIA ROSANE RIBEIRO ALVES'/></a><a href='https://ead.ifms.edu.br/user/profile.php?id=5456' class='contact' data-toggle='tooltip' title='ROSALICE SOUZA SANTIAGO'><img src='https://ead.ifms.edu.br/pluginfile.php/6706/user/icon/moove/f1?rev=16008102' class='rounded-circle' alt='ROSALICE SOUZA SANTIAGO'/></a></div><div class="card-body"><div class="coursecat badge badge-info"><a class="text-white" href="https://ead.ifms.edu.br/course/index.php?categoryid=88">Extensões</a></div><h4 class="card-title"><a class="" href="https://ead.ifms.edu.br/course/view.php?id=22207">Exame de Suficiência</a></h4></div></div></div><div class="paging paging-morelink"><a href="https://ead.ifms.edu.br/course/index.php">Todos os cursos</a></div></div></div><span class="skip-block-to" id="skipavailablecourses"></span><br /><a class="skip-block skip aabtn" href="#skipsitenews">Pular novidades</a><div id="site-news-forum"><h2>Novidades</h2><div id="discussion-list-68a58c3ba0ed568a58c3b753de2" data-contextid="84" data-cmid="6" data-name="Novidades" data-group="" data-grading-component="" data-grading-component-subtype="" data-gradable-itemtype="forum" data-initialuserid="471" >
+
+
+    
+
+
+    <div class="p-t-1 p-b-1">
+    </div>
+
+           <article
+    id="p109"
+    class="forum-post-container mb-2"
+    data-post-id="109"
+    data-region="post"
+    data-target="109-target"
+    tabindex="0"
+    aria-labelledby="post-header-109-68a58c3ba0ed568a58c3b753de2"
+    aria-describedby="post-content-109"
+>
+    <div
+        class="d-flex border p-2 mb-2 forumpost focus-target  "
+        aria-label='Assunto (oculto) por Autor (oculto)'
+        data-post-id="109" data-content="forum-post"
+    >
+        
+
+        <div class="d-flex flex-column w-100"  data-region-content="forum-post-core">
+            <header id="post-header-109-68a58c3ba0ed568a58c3b753de2" class="mb-2 header row d-flex">
+                        <div class="mr-2" style="width: 45px;">
+                        </div>
+                <div class="d-flex flex-column">
+                        <h3 class="h6 font-weight-bold mb-0" data-region-content="forum-post-core-subject" data-reply-subject="Re: Assunto (oculto)" >Assunto (oculto)</h3>
+                        <div class="mb-3" tabindex="-1">
+                            
+                                <time id="time-created-109-68a58c3ba0ed568a58c3b753de2" class="" datetime=""
+      data-timestamp=""
+      data-datetimeformat="%Y-%m-%dT%H:%M%z">
+        quarta, 31 dez 1969, 20:00
+</time>
+                        </div>
+                </div>
+            </header>
+
+            <div class="d-flex body-content-container">
+                        <div class="mr-2 author-groups-container" style="width: 45px; flex-shrink: 0">
+                        </div>
+
+                <div class="no-overflow w-100 content-alignment-container">
+                    <div id="post-content-109" class="post-content-container">
+                        Este post não pode ser visualizada por você, provavelmente porque você ainda não postou na discussão, o tempo máximo de edição ainda não terminou, a discussão não iniciou ou a discussão expirou.
+                    </div>
+
+
+
+                        
+
+
+                            <div class="d-flex flex-wrap">
+                                    <div
+                                        class="post-actions d-flex align-self-end justify-content-end flex-wrap ml-auto"
+                                        data-region="post-actions-container"
+                                        role="menubar"
+                                        aria-label='Assunto (oculto) por Autor (oculto)'
+                                        aria-controls="p109"
+                                    >
+                                    </div>
+                            </div>
+
+                                           <div class="link text-right">
+                       <a href=""
+                          aria-label="Discutir o tópico: Assunto (oculto)">
+                           Discutir este tópico
+                       </a>&nbsp;(0 respostas até agora)
+                   </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <div data-region="replies-container">
+        </div>
+</article>
+
+</div></div><span class="skip-block-to" id="skipsitenews"></span><br /><div class="box py-3 mdl-align"><form action="https://ead.ifms.edu.br/course/search.php" id="coursesearch" method="get" class="form-inline">
+    <fieldset class="coursesearchbox invisiblefieldset">
+        <label for="shortsearchbox">Buscar cursos</label>
+        <input id="shortsearchbox" name="q" type="text" size="12" value="" class="form-control mb-1 mb-sm-0">
+        <input name="areaids" type="hidden" value="core_course-course">
+        <button class="btn btn-secondary" type="submit">Vai</button>
+            <a class="btn btn-link p-0" role="button"
+                data-container="body" data-toggle="popover"
+                data-placement="right" data-content="&lt;div class=&quot;no-overflow&quot;&gt;&lt;p&gt;Você pode pesquisar por várias palavras ao mesmo tempo e pode refinar sua busca da seguinte forma:&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;palavra - encontra qualquer ocorrência dessa palavra no texto&lt;/li&gt;
+&lt;li&gt;+palavra - apenas palavras correspondentes idênticas serão encontradas.&lt;/li&gt;
+&lt;li&gt;-palavra - não inclui resultados que contenham essa palavra.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt; "
+                data-html="true" tabindex="0" data-trigger="focus">
+              <i class="icon fa slicon-question text-info fa-fw "  title="Ajuda com Pesquisar cursos" aria-label="Ajuda com Pesquisar cursos"></i>
+            </a>
+    </fieldset>
+</form></div><br /></div>
+        </div>
+
+            <div class="container-fluid frontpage-numbers">
+                <div class="row">
+                    <div class="col-md-3">
+                        <h2><p>Alguns</p>Números</h2>
+                    </div>
+        
+                    <div class="col-md-3 number">
+                        <span class="fa fa-user-circle fa-4x"></span>
+                        <h3>75313</h3>
+                        <hr />
+                        <p>Usuários</p>
+                    </div>
+        
+                    <div class="col-md-3 number">
+                        <span class="fa fa-graduation-cap fa-4x"></span>
+                        <h3>30625</h3>
+                        <hr />
+                        <p>Cursos</p>
+                    </div>
+        
+                    <div class="col-md-3 number">
+                        <span class="fa fa-puzzle-piece fa-4x"></span>
+                        <h3>963595</h3>
+                        <hr />
+                        <p>Atividades</p>
+                    </div>
+                </div>
+            </div>
+
+    </div>
+
+
+    
+
+</div><!-- Ends .page-wrapper -->
+
+<div id="top-footer">
+  <div class="container-fluid">
+    <div class="row">
+        <div class="col-md-7 contact">
+            <h3>Manter contato</h3>
+            <h4>Moodle EAD IFMS</h4>
+            <ul>
+                    <li>
+                        <i class="slicon-globe"></i>
+                        <a href="https://ifms.edu.br" target="_blank">https://ifms.edu.br</a>
+                    </li>
+            </ul>
+        </div>
+        <div class="col-md-5 social">
+          <ul>
+
+
+
+
+
+          </ul>
+
+          <div class="plugins_standard_footer_html"><div class="tool_dataprivacy mb-2"><a class="btn btn-default" href="https://ead.ifms.edu.br/admin/tool/dataprivacy/summary.php"><i class='slicon-folder-alt'></i> Resumo de retenção de dados</a></div><div class="mobilefooter mb-2"><a class="btn btn-primary" href="https://download.moodle.org/mobile?version=2020061518&amp;lang=pt_br&amp;iosappid=633359593&amp;androidappid=com.moodle.moodlemobile"><i class='slicon-screen-smartphone'></i> Baixar o aplicativo móvel.</a></div></div>
+        </div>
+    </div>
+  </div>
+</div>
+<footer id="page-footer" class="p-y-1">
+  <div class="container-fluid">
+      <div id="course-footer"></div>
+
+      <div class="madewithmoodle">
+          <p>Orgulhosamente feito com</p>
+          <a href="https://moodle.org"><img src="https://ead.ifms.edu.br/theme/moove/pix/moodle-logo-white.png" alt="Moodle logo"></a>
+      </div>
+
+      <div class="madeby">
+          <p>Feito com <i class="text-danger fa fa-heart"></i> por <a href="http://conecti.me">conecti.me</a></p>
+      </div>
+  </div>
+</footer>
+
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-84855318-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-84855318-1');
+</script>
+
+
+<div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script><script>
+//<![CDATA[
+var require = {
+    baseUrl : 'https://ead.ifms.edu.br/lib/requirejs.php/1699458448/',
+    // We only support AMD modules with an explicit define() statement.
+    enforceDefine: true,
+    skipDataMain: true,
+    waitSeconds : 0,
+
+    paths: {
+        jquery: 'https://ead.ifms.edu.br/lib/javascript.php/1699458448/lib/jquery/jquery-3.5.1.min',
+        jqueryui: 'https://ead.ifms.edu.br/lib/javascript.php/1699458448/lib/jquery/ui-1.12.1/jquery-ui.min',
+        jqueryprivate: 'https://ead.ifms.edu.br/lib/javascript.php/1699458448/lib/requirejs/jquery-private'
+    },
+
+    // Custom jquery config map.
+    map: {
+      // '*' means all modules will get 'jqueryprivate'
+      // for their 'jquery' dependency.
+      '*': { jquery: 'jqueryprivate' },
+      // Stub module for 'process'. This is a workaround for a bug in MathJax (see MDL-60458).
+      '*': { process: 'core/first' },
+
+      // 'jquery-private' wants the real jQuery module
+      // though. If this line was not here, there would
+      // be an unresolvable cyclic dependency.
+      jqueryprivate: { jquery: 'jquery' }
+    }
+};
+
+//]]>
+</script>
+<script src="https://ead.ifms.edu.br/lib/javascript.php/1699458448/lib/requirejs/require.min.js"></script>
+<script>
+//<![CDATA[
+M.util.js_pending("core/first");require(['core/first'], function() {
+require(['core/prefetch']);
+;
+require(["media_videojs/loader"], function(loader) {
+    loader.setUp(function(videojs) {
+        videojs.options.flash.swf = "https://ead.ifms.edu.br/media/player/videojs/videojs/video-js.swf";
+videojs.addLanguage('pt-BR', {
+  "Audio Player": "Reprodutor de áudio",
+  "Video Player": "Reprodutor de vídeo",
+  "Play": "Tocar",
+  "Pause": "Pausar",
+  "Replay": "Tocar novamente",
+  "Current Time": "Tempo",
+  "Duration": "Duração",
+  "Remaining Time": "Tempo Restante",
+  "Stream Type": "Tipo de Stream",
+  "LIVE": "AO VIVO",
+  "Loaded": "Carregado",
+  "Progress": "Progresso",
+  "Progress Bar": "Barra de progresso",
+  "progress bar timing: currentTime={1} duration={2}": "{1} de {2}",
+  "Fullscreen": "Tela Cheia",
+  "Non-Fullscreen": "Tela Normal",
+  "Mute": "Mudo",
+  "Unmute": "Habilitar Som",
+  "Playback Rate": "Velocidade",
+  "Subtitles": "Legendas",
+  "subtitles off": "Sem Legendas",
+  "Captions": "Anotações",
+  "captions off": "Sem Anotações",
+  "Chapters": "Capítulos",
+  "Descriptions": "Descrições",
+  "descriptions off": "sem descrições",
+  "Audio Track": "Faixa de áudio",
+  "Volume Level": "Nível de volume",
+  "You aborted the media playback": "Você parou a execução do vídeo.",
+  "A network error caused the media download to fail part-way.": "Um erro na rede causou falha durante o download da mídia.",
+  "The media could not be loaded, either because the server or network failed or because the format is not supported.": "A mídia não pode ser carregada, por uma falha de rede ou servidor ou o formato não é suportado.",
+  "No compatible source was found for this media.": "Nenhuma fonte foi encontrada para esta mídia.",
+  "The media playback was aborted due to a corruption problem or because the media used features your browser did not support.": "A reprodução foi interrompida devido à um problema de mídia corrompida ou porque a mídia utiliza funções que seu navegador não suporta.",
+  "The media is encrypted and we do not have the keys to decrypt it.": "A mídia está criptografada e não temos as chaves para descriptografar.",
+  "Play Video": "Tocar Vídeo",
+  "Close": "Fechar",
+  "Close Modal Dialog": "Fechar Diálogo Modal",
+  "Modal Window": "Janela Modal",
+  "This is a modal window": "Isso é uma janela-modal",
+  "This modal can be closed by pressing the Escape key or activating the close button.": "Esta janela pode ser fechada pressionando a tecla de Escape.",
+  ", opens captions settings dialog": ", abre as configurações de legendas de comentários",
+  ", opens subtitles settings dialog": ", abre as configurações de legendas",
+  ", opens descriptions settings dialog": ", abre as configurações",
+  ", selected": ", selecionada",
+  "captions settings": "configurações de legendas de comentários",
+  "subtitles settings": "configurações de legendas",
+  "descriptions settings": "configurações das descrições",
+  "Text": "Texto",
+  "White": "Branco",
+  "Black": "Preto",
+  "Red": "Vermelho",
+  "Green": "Verde",
+  "Blue": "Azul",
+  "Yellow": "Amarelo",
+  "Magenta": "Magenta",
+  "Cyan": "Ciano",
+  "Background": "Plano-de-Fundo",
+  "Window": "Janela",
+  "Transparent": "Transparente",
+  "Semi-Transparent": "Semi-Transparente",
+  "Opaque": "Opaco",
+  "Font Size": "Tamanho da Fonte",
+  "Text Edge Style": "Estilo da Borda",
+  "None": "Nenhum",
+  "Raised": "Elevado",
+  "Depressed": "Acachapado",
+  "Uniform": "Uniforme",
+  "Dropshadow": "Sombra de projeção",
+  "Font Family": "Família da Fonte",
+  "Proportional Sans-Serif": "Sans-Serif(Sem serifa) Proporcional",
+  "Monospace Sans-Serif": "Sans-Serif(Sem serifa) Monoespaçada",
+  "Proportional Serif": "Serifa Proporcional",
+  "Monospace Serif": "Serifa Monoespaçada",
+  "Casual": "Casual",
+  "Script": "Script",
+  "Small Caps": "Maiúsculas Pequenas",
+  "Reset": "Redefinir",
+  "restore all settings to the default values": "restaurar todas as configurações aos valores padrão",
+  "Done": "Salvar",
+  "Caption Settings Dialog": "Caíxa-de-Diálogo das configurações de Legendas",
+  "Beginning of dialog window. Escape will cancel and close the window.": "Iniciando a Janela-de-Diálogo. Pressionar Escape irá cancelar e fechar a janela.",
+  "End of dialog window.": "Fim da Janela-de-Diálogo",
+  "{1} is loading.": "{1} está carregando."
+});
+
+    });
+});;
+
+require(['theme_boost/loader']);
+
+require(['theme_boost/drawer'], function(mod) {
+    mod.init();
+});
+
+require(['theme_moove/metismenu', 'jquery'], function(metisMenu, $) {
+    $(".metismenu").metisMenu();
+});
+
+require([], function() {
+    var iconsearch = document.querySelector('.moove-search-input .slicon-magnifier');
+    var btnclosesearch = document.querySelector('.search-input-form .close-search');
+    var searchinputform = document.querySelector('.moove-search-input');
+
+    if (iconsearch) {
+
+        var togglesearchinputform = function() {
+            searchinputform.classList.toggle('expanded');
+        }
+
+        iconsearch.onclick = togglesearchinputform;
+        btnclosesearch.onclick = togglesearchinputform;
+    }
+});
+
+require(['theme_moove/accessibilitybar'], function(bar) {
+    bar.init();
+});
+
+require(['theme_moove/themesettings'], function(themesettings) {
+    themesettings.init();
+});
+
+;
+
+    /** Fetches the formatted date/time for the time element's datetime attribute. */
+    require(['core/user_date'], function(UserDate) {
+        var root = document.getElementById('time-created-109-68a58c3ba0ed568a58c3b753de2');
+        // Fetch value for the datetime attribute using core/user_date, if it's not available.
+        if (!root.getAttribute('datetime')) {
+            var dateTimeFormat = root.getAttribute('data-datetimeformat');
+            var timestamp = root.getAttribute('data-timestamp');
+
+            if (!dateTimeFormat.match(/%(?![YmdHMSzZ])./g)) {
+                var zeroPad = function(nNum, nPad) {
+                    return ((Math.pow(10, nPad) + nNum) + '').slice(1);
+                };
+
+                var date = new Date(timestamp * 1000);
+
+                var datetime = dateTimeFormat.replace(/%./g, function(sMatch) {
+                    return (({
+                        '%Y': date.getFullYear(),
+                        '%m': zeroPad(date.getMonth() + 1, 2),
+                        '%d': zeroPad(date.getDate(), 2),
+                        '%H': zeroPad(date.getHours(), 2),
+                        '%M': zeroPad(date.getMinutes(), 2),
+                        '%S': zeroPad(date.getSeconds(), 2),
+                        '%z': date.toTimeString().replace(/.+GMT([+-]\d+).+/, '$1'),
+                        '%Z': date.toTimeString().replace(/.+\((.+?)\)$/, '$1')
+                    }[sMatch] || '') + '') || sMatch;
+                });
+                root.setAttribute('datetime', datetime);
+            }  else {
+                // Otherwise, use core/user_date.
+                var timestamps = [{
+                    timestamp: timestamp,
+                    format: dateTimeFormat,
+                    type: 'gregorian',
+                    fixday: 0,
+                    fixhour: 0
+                }];
+                UserDate.get(timestamps).done(function(dates) {
+                    var datetime = dates.pop();
+                    root.setAttribute('datetime', datetime);
+                });
+            }
+        }
+    });
+;
+
+    require(['jquery', 'mod_forum/discussion_list'], function($, View) {
+        var root = $('#discussion-list-68a58c3ba0ed568a58c3b753de2');
+        View.init(root);
+    });
+;
+M.util.js_pending('core/notification'); require(['core/notification'], function(amd) {amd.init(2, [], false); M.util.js_complete('core/notification');});;
+M.util.js_pending('core/log'); require(['core/log'], function(amd) {amd.setConfig({"level":"warn"}); M.util.js_complete('core/log');});;
+M.util.js_pending('core/page_global'); require(['core/page_global'], function(amd) {amd.init(); M.util.js_complete('core/page_global');});M.util.js_complete("core/first");
+});
+//]]>
+</script>
+<script>
+//<![CDATA[
+M.str = {"moodle":{"lastmodified":"\u00daltima atualiza\u00e7\u00e3o","name":"Nome","error":"Erro","info":"Informa\u00e7\u00e3o","yes":"Sim","no":"N\u00e3o","cancel":"Cancelar","confirm":"Confirmar","areyousure":"Voc\u00ea tem certeza?","closebuttontitle":"Fechar","unknownerror":"Erro desconhecido","file":"Arquivo","url":"URL"},"repository":{"type":"Tipo","size":"Tamanho","invalidjson":"palavra JSON inv\u00e1lida","nofilesattached":"Nenhum arquivo anexado","filepicker":"Seletor de arquivos","logout":"Sair","nofilesavailable":"Nenhum arquivo dispon\u00edvel","norepositoriesavailable":"Desculpe, nenhum dos seus reposit\u00f3rios atuais pode retornar arquivos no formato solicitado.","fileexistsdialogheader":"Arquivo existe","fileexistsdialog_editor":"Um arquivo com este nome j\u00e1 foi anexado ao texto que voc\u00ea est\u00e1 editando.","fileexistsdialog_filemanager":"Um arquivo com este nome j\u00e1 foi anexado","renameto":"Renomear para \"{$a}\"","referencesexist":"Existem {$a} links para esse arquivo","select":"Selecione"},"admin":{"confirmdeletecomments":"Voc\u00ea est\u00e1 prestes a excluir coment\u00e1rios, tem certeza?","confirmation":"Confirma\u00e7\u00e3o"},"debug":{"debuginfo":"Informa\u00e7\u00f5es de depura\u00e7\u00e3o","line":"Linha","stacktrace":"Rastreamento de pilha"},"langconfig":{"labelsep":":&nbsp;"}};
+//]]>
+</script>
+<script>
+//<![CDATA[
+(function() {Y.use("moodle-filter_mathjaxloader-loader",function() {M.filter_mathjaxloader.configure({"mathjaxconfig":"MathJax.Hub.Config({\r\n    config: [\"Accessible.js\", \"Safe.js\"],\r\n    errorSettings: { message: [\"!\"] },\r\n    skipStartupTypeset: true,\r\n    messageStyle: \"none\"\r\n});\r\n","lang":"pt-br"});
+});
+M.util.help_popups.setup(Y);
+ M.util.js_pending('random68a58c3b753de3'); Y.on('domready', function() { M.util.js_complete("init");  M.util.js_complete('random68a58c3b753de3'); });
+})();
+//]]>
+</script>
+
+
+</body>
+</html>
